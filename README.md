@@ -63,4 +63,4 @@ Together, the name represents technology that is thoughtfully built and grounded
 
 ## Who We Work With
 
-Makebeen supports startups, growing businesses, and teams that need reliable execution across web engineering, data platforms, analytics, and intelligent automation.
+Makebeen supports startups, growing businesses, established businesses, and teams that need reliable execution across web engineering, data platforms, analytics, and intelligent automation.
