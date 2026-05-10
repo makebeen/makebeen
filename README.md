@@ -64,13 +64,3 @@ Together, the name represents technology that is thoughtfully built and grounded
 ## Who We Work With
 
 Makebeen supports startups, growing businesses, and teams that need reliable execution across web engineering, data platforms, analytics, and intelligent automation.
-
-## GitHub Focus
-
-This GitHub space highlights:
-
-- Open-source utilities
-- Internal frameworks and templates
-- Demo applications and product prototypes
-- AI and data experiments
-- Engineering best practices
